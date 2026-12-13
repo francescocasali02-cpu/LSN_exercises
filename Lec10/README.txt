@@ -1,0 +1,1 @@
+Attenzione: non cancellare i file seed_i_j.in, sono tutti necessari per il corretto funzionamento del codice.
